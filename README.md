@@ -1,2 +1,3 @@
-# hyper-e-learning-knyv
-Repository to test GitHub automation for issue management
+# Hyper E Learning Knyv
+
+A repository to test GitHub automation for issue management.
